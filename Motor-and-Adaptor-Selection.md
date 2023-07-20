@@ -1,0 +1,44 @@
+# 7.1 MOTOR SIZING CALCULATIONS 
+## Torque for X-Plane (Motor for rack and pinion):
+* Volume of rack = 63 g/cm^3
+* Density of pinion = 1.14 g/cm^3
+* Mass of nylon rollers = Density x Volume = 452.389 x 1.14 = 515.72 g = 0.516 kg
+* Distance from the centre of mass to the motor = 3 cm
+* Force required to move the nylon rollers = mass x gravity = 0.516 x 9.81 = 5.062 N
+* Torque required to move the nylon rollers = radius form the centre x Force required = 3 x 5.062 = 15.186 N-cm 
+* Factor of safety = 1.5
+* Torque with factor of safety = Torque x FOS = 15.186 x 1.5 = 22.779 kg-cm => for 1 roller : 11.389 kg-cm
+* DC motor required = 10 RPM at 12V
+
+## Torque for Y-Plane (pulley system):
+* Volume of acrylic sheet = 210.09 cm^3
+* Density of acrylic sheet = 1.19 g/cm^3
+* Mass of acrylic sheet = Density x Volume = 210.09 x 1.19 = 250.01 g = 0.250 kg
+* Distance from the centre of mass to the motor = 10 cm
+* Force required to move the acrylic sheet = mass x gravity = 0.250 x 9.81 = 2.453 N
+* Torque required to move the acrylic sheet = radius form the centre x Force required = 7 x 2.453 = 17.171 N-cm = 1.75 kg-cm
+* Factor of safety = 1.5
+* Torque with factor of safety = Torque x FOS = 1.75 x 1.5 = 2.62 kg-cm
+* DC motor required = 45 RPM at 12V
+
+# 7.2 ADAPTER CALCULATIONS
+## Adapter selection:
+Power value =2 * 5 * 1.2=12V
+
+From the power value calculations, we can use a 12V-1A adapter to run the motors.
+
+DC motor for the rack and pinion:-
+* DC Motor operating voltage = 12V
+* Nominal current = 300mA 
+* Total current (with FOS = 1.2) = 360mA
+* Torque needed = 10-12 kg-cm
+* DC Motor = 12V - 10 rpm
+* Adapter required for the following : 12V - 1A
+
+DC motor for the pulley system:-
+* DC Motor operating voltage = 12V
+* Nominal current = 300mA 
+* Total current (with FOS = 1.2) = 360mA
+* Torque needed = 2-3 kg-cm
+* DC Motor = 12V - 45 rpm
+* Adapter required for the following : 12V - 1A
