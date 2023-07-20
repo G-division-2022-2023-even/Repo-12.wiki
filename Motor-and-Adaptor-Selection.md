@@ -1,3 +1,4 @@
+#9
 # 7.1 MOTOR SIZING CALCULATIONS 
 ## Torque for X-Plane (Motor for rack and pinion):
 * Volume of rack = 63 g/cm^3
