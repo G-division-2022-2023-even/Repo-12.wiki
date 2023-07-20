@@ -1,5 +1,4 @@
-#9
-# 7.1 MOTOR SIZING CALCULATIONS 
+# 9.1 MOTOR SIZING CALCULATIONS 
 ## Torque for X-Plane (Motor for rack and pinion):
 * Volume of rack = 63 g/cm^3
 * Density of pinion = 1.14 g/cm^3
@@ -22,7 +21,7 @@
 * Torque with factor of safety = Torque x FOS = 1.75 x 1.5 = 2.62 kg-cm
 * DC motor required = 45 RPM at 12V
 
-# 7.2 ADAPTER CALCULATIONS
+# 9.2 ADAPTER CALCULATIONS
 ## Adapter selection:
 Power value =2 * 5 * 1.2=12V
 
