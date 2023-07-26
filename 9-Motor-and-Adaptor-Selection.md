@@ -1,22 +1,20 @@
 # 9.1 MOTOR SIZING CALCULATIONS 
 ## Torque for X-Plane (Motor for rack and pinion):
-* Volume of rack = 63 g/cm^3
+* Volume of rack = 23.78 g/cm^3
 * Density of pinion = 1.14 g/cm^3
-* Mass of nylon rollers = Density x Volume = 452.389 x 1.14 = 515.72 g = 0.516 kg
-* Distance from the centre of mass to the motor = 3 cm
-* Force required to move the nylon rollers = mass x gravity = 0.516 x 9.81 = 5.062 N
-* Torque required to move the nylon rollers = radius form the centre x Force required = 3 x 5.062 = 15.186 N-cm 
+*approximate mass of the dc motor and the rotating component is=164.8 g/cm^3 
+* Force required to move the rack= mass x gravity = 0.3868 x 9.81 = 3.79 N
+* Torque required for the pinion to move= radius form the centre is radius x Force required = 4.5 x 3.79 = 20.84 N-cm 
 * Factor of safety = 1.5
-* Torque with factor of safety = Torque x FOS = 15.186 x 1.5 = 22.779 kg-cm => for 1 roller : 11.389 kg-cm
-* DC motor required = 10 RPM at 12V
+* Torque with factor of safety = Torque x FOS = 17.5 x 1.5 =26.2 kg-cm 
+* DC motor required = 10 to 3.5 RPM at 12V
 
 ## Torque for Y-Plane (pulley system):
-* Volume of acrylic sheet = 210.09 cm^3
+* Volume of acrylic sheet = 150 cm^3
 * Density of acrylic sheet = 1.19 g/cm^3
-* Mass of acrylic sheet = Density x Volume = 210.09 x 1.19 = 250.01 g = 0.250 kg
-* Distance from the centre of mass to the motor = 10 cm
-* Force required to move the acrylic sheet = mass x gravity = 0.250 x 9.81 = 2.453 N
-* Torque required to move the acrylic sheet = radius form the centre x Force required = 7 x 2.453 = 17.171 N-cm = 1.75 kg-cm
+* Mass of acrylic sheet = Density x Volume = 150 x 1.19 =  g = 0.1785 kg
+* Force required to move the acrylic sheet = mass x gravity = 0.1785 x 9.81 = 1.75 N
+* Torque required to move the acrylic sheet = radius form the centre x Force required = 5.4x 1.75 = 9.45 N-cm = 0.963 kg-cm
 * Factor of safety = 1.5
 * Torque with factor of safety = Torque x FOS = 1.75 x 1.5 = 2.62 kg-cm
 * DC motor required = 45 RPM at 12V
