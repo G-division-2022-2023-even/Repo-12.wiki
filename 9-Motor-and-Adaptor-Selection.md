@@ -2,7 +2,7 @@
 ## Torque for X-Plane (Motor for rack and pinion):
 * Volume of rack = 23.78 g/cm^3
 * Density of pinion = 1.14 g/cm^3
-*approximate mass of the dc motor and the rotating component is=164.8 g/cm^3 
+* approximate mass of the dc motor and the rotating component is=164.8 g/cm^3 
 * Force required to move the rack= mass x gravity = 0.3868 x 9.81 = 3.79 N
 * Torque required for the pinion to move= radius form the centre is radius x Force required = 4.5 x 3.79 = 20.84 N-cm 
 * Factor of safety = 1.5
